@@ -1,0 +1,46 @@
+# REPLACE entire .gitignore with this:
+@"
+# Flutter/Dart generated files
+.dart_tool/
+.packages
+build/
+coverage/
+lib/generated_plugin_registrant.dart
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Platform folders (Skip - Chrome only)
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+test/
+bin/
+
+# Metadata & lock
+.metadata
+pubspec.lock
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+android/local.properties
+"@ | Out-File -FilePath .gitignore -Encoding utf8
